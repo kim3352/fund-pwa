@@ -1,0 +1,9 @@
+{
+"name":"个人基金理财工作台",
+"short_name":"基金工作台",
+"start_url":"./",
+"display":"standalone",
+"background_color":"#f4f5f7",
+"theme_color":"#8aa39b",
+"icons":[]
+}
